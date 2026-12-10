@@ -1,15 +1,95 @@
 # CS 340 Client/Server Development
 
-## Grazioso Salvare dashboard
-
-This dashboard helps Grazioso Salvare review Austin Animal Center records for potential search-and-rescue dogs. The three rescue filters apply the client’s breed, sex, and age criteria. Staff can review the matching records in a sortable table, see which breeds appear in the results, and view the recorded location for a selected animal.
+## Project files
 
 - [Final dashboard notebook](ProjectTwoDashboard.ipynb)
 - [Project Two README with screenshots (Word)](Project%20Two.docx)
 - [Reusable Python CRUD module](CRUD_Python_Module.py)
 - [Austin Animal Center dataset](aac_shelter_outcomes.csv)
 
-To run the notebook in JupyterLab, import the CSV into the MongoDB `aac.animals` collection and use an account with read access. The CRUD module connects to MongoDB on `localhost:27017` and prompts for the password when the notebook runs. Keep the supplied logo in the same directory as the notebook.
+## 7-2 Project Two Submission
+
+Name: Marcelo Barbosa
+
+Date: December 8, 2026
+
+### Project Two README
+
+### About the Project
+
+For this project, I finished developing the Grazioso Salvare dashboard using Python, MongoDB, and Dash. The purpose of the dashboard is to help identify dogs that could be good candidates for different types of search-and-rescue training.
+
+The dashboard connects to the Austin Animal Center database and allows users to filter animal records based on the rescue type. It also displays the results in an interactive table, a pie chart, and a map.
+
+### Tools Used
+
+I used MongoDB to store the animal records and PyMongo to connect the database to Python. MongoDB works well for this project because the information is stored in documents, and Python can retrieve specific records using queries.
+
+I used the CRUD Python module from Project One to connect to MongoDB and retrieve the animal records. Dash was used to build the dashboard and handle interactions between the filters, table, and charts. I also used Plotly to create the pie chart and Dash Leaflet to display the map.
+
+I completed the work in JupyterLab using Codio.
+
+### Dashboard Functionality
+
+The dashboard has four filtering options: Water Rescue, Mountain or Wilderness Rescue, Disaster or Individual Tracking, and Reset.
+
+Each rescue filter searches for dogs based on the breeds, sex, and age requirements provided by Grazioso Salvare. When a filter is selected, the data table and charts update automatically.
+
+The table allows users to view, sort, filter, and select animal records. The pie chart shows the distribution of breeds in the selected results. The map displays the location of the selected animal.
+
+The Reset option removes the rescue filters and brings back the complete animal dataset.
+
+### Getting Started
+
+To run the project, MongoDB must be running with the Austin Animal Center dataset imported into the aac database. The aacuser account must also have permission to read the animal records.
+
+The ProjectTwoDashboard.ipynb notebook, CRUD_Python_Module.py file, and Grazioso Salvare logo must be available in the project folder.
+
+Open the notebook in JupyterLab, configure the database credentials, and run the code. Once the Dash application starts, open the dashboard link to view the application.
+
+### Challenges
+
+One challenge I had was connecting the dashboard to MongoDB. At first, the connection failed because the password in the notebook did not match my database account. I corrected the credentials and tested the connection again.
+
+Another challenge was making sure the dashboard components updated correctly when different rescue filters were selected. I tested each filter separately and checked that the table, pie chart, and map displayed the matching results.
+
+After testing the Water Rescue, Mountain or Wilderness Rescue, Disaster or Individual Tracking, and Reset options, the dashboard worked as expected.
+
+### Testing and Results
+
+The following screenshots show the dashboard running with the complete dataset and each required rescue filter. They demonstrate that the table and charts respond to the user's selections.
+
+![Project Two dashboard screenshot 1](docs/screenshots/dashboard-01.png)
+
+![Project Two dashboard screenshot 2](docs/screenshots/dashboard-02.png)
+
+![Project Two dashboard screenshot 3](docs/screenshots/dashboard-03.png)
+
+![Project Two dashboard screenshot 4](docs/screenshots/dashboard-04.png)
+
+![Project Two dashboard screenshot 5](docs/screenshots/dashboard-05.png)
+
+![Project Two dashboard screenshot 6](docs/screenshots/dashboard-06.png)
+
+![Project Two dashboard screenshot 7](docs/screenshots/dashboard-07.png)
+
+![Project Two dashboard screenshot 8](docs/screenshots/dashboard-08.png)
+
+![Project Two dashboard screenshot 9](docs/screenshots/dashboard-09.png)
+
+![Project Two dashboard screenshot 10](docs/screenshots/dashboard-10.png)
+
+![Project Two dashboard screenshot 11](docs/screenshots/dashboard-11.png)
+
+![Project Two dashboard screenshot 12](docs/screenshots/dashboard-12.png)
+
+### Resources
+
+- [MongoDB Documentation](https://www.mongodb.com/docs/)
+- [PyMongo Documentation](https://pymongo.readthedocs.io/)
+- [Dash Documentation](https://dash.plotly.com/)
+- [Plotly Python Documentation](https://plotly.com/python/)
+- [Austin Animal Center Outcomes Dataset](https://doi.org/10.26000/025.000001)
 
 ## Module Eight journal
 
