@@ -104,4 +104,3 @@ I translated Grazioso Salvare’s requirements for water rescue, mountain or wil
 ### Why computer science matters
 
 Computer scientists design and test systems that help people use information and make decisions. Grazioso Salvare staff could use the dashboard to narrow a large collection of shelter records to a shortlist for each kind of rescue work. Applying the same criteria each time would make that initial review more consistent and give staff more time to evaluate individual dogs before choosing which ones to consider for training.
-
